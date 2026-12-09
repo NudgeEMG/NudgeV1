@@ -46,9 +46,37 @@ graph TD
 
 ## Repository Structure
 
-*   **`/App`**: Android Studio project built with Jetpack Compose, Material3, Room SQLCipher, and Hilt.
-*   **`/Software/XIAO_C6_Firmware`**: Production C++ firmware for the XIAO ESP32-C6, including FreeRTOS tasks and the Edge Impulse C++ library.
-*   **`/Software/ServoController`**: Hardware benchmarking suite for PCA9685 calibration and cable tension testing.
+```
+NudgeV1/
+├── App/                     # Android mobile application workspace
+│   └── android/             # Android Studio project (Jetpack Compose, Hilt, Room SQLCipher)
+├── Hardware/                # Physical exoskeleton mechanical & electrical design assets
+│   ├── CAD Models           # 3D printable chassis & housing files (.stl, .3mf)
+│   └── Schematics           # Circuit schematics & wiring diagrams (.pdf, .eprj)
+├── Software/                # Embedded firmware & microcontroller software stack
+│   ├── XIAO_C6_Firmware/    # Primary C++/Arduino firmware for XIAO ESP32-C6
+│   ├── BLESystem/           # Custom Binary TLV BLE communication stack
+│   ├── ServoController/     # PCA9685 PWM driver & tendon actuation module
+│   └── NudgeController/     # PlatformIO embedded development workspace
+└── tmp_PresentationStuff/   # Media assets and presentation renders
+```
+
+### Main Directories Overview
+
+* **[`/App`](./App)**: Native Android clinical and patient platform built with Kotlin, Jetpack Compose, Material3, Hilt, and Room SQLCipher.
+  * **`App/android/app`**: Contains the source code for real-time 50Hz sEMG biofeedback visualization, gamified therapy exercises (e.g., Flappy Bird minigame), guided calibration flows, and physician insights portal.
+
+* **[`/Hardware`](./Hardware)**: Physical design specifications, CAD models, and electrical circuit schematics for the wearable device.
+  * **3D CAD Files**: Contains 3D printable exoskeleton structures, pulley mounts, cable guides, and sensor housings (`.stl`, `.3mf`, EasyEDA `.eprj`).
+  * **Electrical Diagrams**: Schematic diagrams (`.pdf`) covering pinouts and wiring for the XIAO ESP32-C6, MyoWare 2.0 sEMG sensors, and PCA9685 16-channel servo driver.
+
+* **[`/Software`](./Software)**: Centralized firmware codebase and embedded control suites for the microcontroller ecosystem.
+  * **`XIAO_C6_Firmware/`**: Production firmware for the XIAO ESP32-C6 microcontroller. Handles triple-channel sEMG envelope sampling, TensorFlow Lite / Edge Impulse neural net inference, and BLE streaming.
+  * **`BLESystem/`**: Implementation of the custom binary Type-Length-Value (TLV) protocol over Bluetooth Low Energy (BLE 5.3) for low-latency telemetry transmission.
+  * **`ServoController/`**: High-precision motor control software for the PCA9685 PWM driver, managing pull-pull tendon tension and Power Take-Off (PTO) locking mechanisms.
+  * **`NudgeController/`**: PlatformIO workspace configured for modular firmware development and automated testing.
+
+* **`/tmp_PresentationStuff`**: Media storage containing casing renders (`CaseV1.png`), project presentation diagrams, and promotional materials.
 
 ---
 
