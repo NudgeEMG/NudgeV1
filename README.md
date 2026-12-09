@@ -1,6 +1,6 @@
 # Nudge: sEMG Active Rehabilitation Wearable
 
-**Nudge** is an advanced active-rehabilitation assistive wearable designed for patients recovering from neurological injuries (e.g., Stroke, TBI). By combining high-frequency **Surface Electromyography (sEMG)**, **Edge Artificial Intelligence (TinyML)**, and **Dual-Drive Mechanical Actuation**, Nudge bridges the gap between passive therapy and intentional motor recovery.
+**Nudge** is an advanced active-rehabilitation assistive wearable designed for patients recovering from neurological or physical injuries (e.g., Stroke, TBI, arthritis). By combining high-frequency **Surface Electromyography (sEMG)**, **Edge Artificial Intelligence (TinyML)**, and **Dual-Drive Mechanical Actuation**, Nudge bridges the gap between passive therapy and intentional motor recovery.
 
 ---
 
